@@ -5,10 +5,12 @@ title = 'About'
 hidemeta = true
 +++
 
-I'm Anik Rahman, a computer science student at UT Dallas (B.S., graduating spring 2027) building toward an entry-level SOC analyst role, with GRC as a longer-term direction.
+I'm Anik Rahman, a computer science student at UT Dallas (B.S., minor in Business Administration, graduating spring 2027). I'm building toward an entry-level SOC analyst role, with governance, risk and compliance (GRC) as a longer-term direction.
 
-I hold CompTIA Security+ and run a Proxmox home lab where I practice detection, log analysis, and risk assessment. This site documents what I build, what breaks, and what I learn.
+I got into security because I like finding out how systems fail and then showing, with evidence, that the fix works. The best place I've found to practice that is my own Proxmox home lab. There I've built a Wazuh SIEM, written custom detection rules for attacker behavior, simulated and investigated an attack, and assessed the lab's own risks against NIST CSF 2.0 and SOC 2. Each project gets a write-up with what I did, what broke and what I would do differently.
+
+I'm currently working toward CompTIA CySA+ and learning the everyday analyst tools, such as Nmap, Wireshark and Burp Suite. My next lab project is separating the lab from my home network behind a firewall.
 
 **Certifications:** CompTIA Security+ (July 2026)
 
-**Contact:** a.rahman.001@outlook.com
+**Contact:** anik.rahman.infosec@gmail.com
