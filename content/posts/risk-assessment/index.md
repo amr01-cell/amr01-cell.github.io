@@ -85,6 +85,10 @@ The lab and the home devices share one router, so a compromised phone or TV coul
 
 **Evidence.** Before: the browser's saved-password page showing 30 entries. After: the same page showing 0. Personal details are masked.
 
+![Before: 30 saved passwords in the desktop browser, details masked](r3-before.png)
+
+![After: 0 saved passwords](r3-after.png)
+
 ### R4: The read-only account (score 2, Controlled)
 
 **Finding.** The account's key already worked from one address only, and its sessions were restricted. But when I checked what the account may run with elevated rights, one rule for a disk-health tool ended in a wildcard. That allowed extra options, such as switching off the drive's health monitoring. The account was not truly read-only.
@@ -93,6 +97,10 @@ The lab and the home devices share one router, so a compromised phone or TV coul
 
 **Evidence.** Before: the sudo check printed the change command back, meaning it was allowed. After: the same check was denied, and the normal read was still allowed.
 
+![Before: the check printed the change command back, so it was allowed](sudo-before.png)
+
+![After: the change command is denied (exit 1) and the normal read is allowed (exit 0)](sudo-after.png)
+
 ### R5: No backups (score 12 to 8, Controlled)
 
 **Finding.** The server had no scheduled backups.
@@ -100,6 +108,10 @@ The lab and the home devices share one router, so a compromised phone or TV coul
 **Fix.** I wiped and formatted an external drive, mounted it by its unique ID and added it to Proxmox as backup storage. The storage goes offline if the drive is unplugged, so backups cannot silently fill the system disk. A scheduled job backs up every guest, and keeps the last 3 copies of each.
 
 **Evidence.** Before: the backup page with no jobs. After: 13 backups on the drive. A test restore rebuilt a 16 GiB virtual machine as a separate copy and finished with no errors in about 3 minutes. I did not start the copy, so it could not clash with the original on the network.
+
+![Before: the Proxmox backup page with no jobs](backup-before.png)
+
+![After: backups of every guest on the external drive, and the backup job finished OK](backup-after.png)
 
 **Remaining risk.** The drive sits next to the server, so a fire or theft could destroy both.
 
