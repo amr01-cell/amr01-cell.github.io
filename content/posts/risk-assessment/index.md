@@ -1,6 +1,6 @@
 ---
 title: "Home Lab Risk Assessment: NIST CSF 2.0 and SOC 2 Mapping"
-date: 2026-12-15T01:30:00-06:00
+date: 2026-12-15T00:30:00-06:00
 draft: false
 tags: ["GRC", "risk assessment", "NIST CSF 2.0", "SOC 2", "homelab", "Proxmox"]
 summary: "Six risks scored, five fixed and proven with before-and-after evidence, each mapped to NIST CSF 2.0 and SOC 2."
